@@ -1,0 +1,61 @@
+restaurant,order_count,avg_delivery_time_min,rating_count,avg_rating,long_delivery_count,rating_rank
+Abbott - Tremblay,8,26.91,1,4.0,0,13
+Ankunding - Dibbert,12,29.31,2,3.0,0,30
+Bahringer and Sons,7,29.99,0,,0,
+Barton - Gleason,8,23.96,3,3.33,0,29
+"Baumbach, Pollich and Wilkinson",10,24.03,5,4.6,0,7
+Beatty - Farrell,7,33.27,1,5.0,0,1
+Bednar Inc,6,24.92,0,,0,
+"Beier, Prosacco and Bernhard",7,15.49,3,4.67,0,6
+Bergstrom Inc,12,24.62,3,4.0,0,13
+"Blanda-Bogan, Kunde and Metz",4,31.25,0,,0,
+Bradtke and Sons,8,27.89,3,2.67,0,40
+"Bruen, Waelchi and Blick",7,27.48,1,4.0,0,13
+Casper - Schinner,4,17.95,0,,0,
+"Cassin, Wisozk and Ortiz",6,24.07,0,,0,
+"Cole, Hane and Brakus",6,24.64,1,3.0,0,30
+"Corkery-Dickens, Borer and Wisoky",6,28.03,3,4.33,0,12
+"Corwin, Kuphal and Greenholt",6,30.52,3,3.0,0,30
+Crona - Paucek,9,18.28,3,3.67,0,24
+"Davis, Howell and Bednar",13,29.71,2,4.5,0,8
+Emmerich-Adams - Hartmann,6,29.79,3,3.67,0,24
+"Gislason, Heathcote and Terry",3,35.29,1,4.0,0,13
+Hackett - Nikolaus,5,25.27,2,4.0,0,13
+Hills - Erdman,6,16.63,3,3.0,0,30
+"Hoeger, Lindgren and Bergstrom",4,24.03,0,,0,
+Hyatt - Smith,7,28.98,1,5.0,0,1
+"Kling, Konopelski and Sanford",7,22.22,0,,0,
+Kulas and Sons,11,30.51,6,2.83,0,39
+Kuphal - Veum,2,20.89,1,3.0,0,30
+Labadie - Altenwerth,12,23.98,4,4.5,0,8
+"Lang, Boyer and Rogahn",7,27.77,0,,0,
+Legros - Schmitt,8,26.04,1,2.0,0,42
+"Lesch, Schowalter and Wuckert",5,28.87,1,2.0,0,42
+"Littel-Emmerich, Green and Kuvalis",7,28.1,2,4.5,0,8
+"Lowe, Rutherford and Johnston",11,22.27,2,4.0,0,13
+MacGyver Group,5,32.01,0,,0,
+McCullough-Haley - Goodwin,5,25.54,1,4.0,0,13
+Medhurst - Rodriguez,8,31.87,2,4.5,0,8
+"Morar, Funk and Reilly",4,30.51,2,3.0,0,30
+O'Reilly - Goldner,8,22.35,2,2.0,0,42
+Reinger - Christiansen,5,21.85,3,2.67,0,40
+Renner - Mayer,5,28.24,1,4.0,0,13
+Rice LLC,4,19.78,0,,0,
+Ritchie - Macejkovic,5,23.91,3,3.67,0,24
+Rohan - Weissnat,3,20.82,0,,0,
+"Skiles, Mosciski and Doyle",10,27.46,1,5.0,0,1
+"Spinka, Harvey and Mohr",12,25.12,5,4.0,0,13
+"Spinka, Weber-Lehner and Brown",6,34.82,1,5.0,0,1
+"Sporer, Runolfsson-Bradtke and Auer",6,24.09,1,3.0,0,30
+Stark-Medhurst - Schamberger,5,20.76,0,,0,
+Steuber LLC,6,23.47,3,3.0,0,30
+Stokes Group,4,17.83,1,2.0,0,42
+Stroman - Schamberger,3,22.36,3,4.0,0,13
+"Swift, Champlin and Ullrich",3,31.32,2,3.5,0,28
+Towne - Bauch,9,30.22,2,3.0,0,30
+"VonRueden, Bauch and Reichel",5,23.34,3,3.67,0,24
+West-Ziemann Inc,9,28.22,1,5.0,0,1
+Wilderman - Douglas,7,22.84,1,2.0,0,42
+Wilderman and Sons,7,29.0,1,4.0,0,13
+Wisoky Inc,4,38.93,0,,0,
+Zemlak LLC,5,17.33,0,,0,

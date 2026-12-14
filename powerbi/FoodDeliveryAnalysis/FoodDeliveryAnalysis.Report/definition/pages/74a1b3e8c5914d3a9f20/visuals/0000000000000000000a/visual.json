@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0000000000000000000a",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 10000,
+    "width": 1240,
+    "height": 660,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TopRestaurants"
+                    }
+                  },
+                  "Property": "rating_rank"
+                }
+              },
+              "queryRef": "TopRestaurants.rating_rank",
+              "nativeQueryRef": "Rating rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TopRestaurants"
+                    }
+                  },
+                  "Property": "restaurant"
+                }
+              },
+              "queryRef": "TopRestaurants.restaurant",
+              "nativeQueryRef": "Restaurant"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TopRestaurants"
+                    }
+                  },
+                  "Property": "rating_count"
+                }
+              },
+              "queryRef": "TopRestaurants.rating_count",
+              "nativeQueryRef": "Review count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TopRestaurants"
+                    }
+                  },
+                  "Property": "avg_rating"
+                }
+              },
+              "queryRef": "TopRestaurants.avg_rating",
+              "nativeQueryRef": "Average rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TopRestaurants"
+                    }
+                  },
+                  "Property": "avg_delivery_time_min"
+                }
+              },
+              "queryRef": "TopRestaurants.avg_delivery_time_min",
+              "nativeQueryRef": "Average delivery (min)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TopRestaurants"
+                    }
+                  },
+                  "Property": "order_count"
+                }
+              },
+              "queryRef": "TopRestaurants.order_count",
+              "nativeQueryRef": "Orders"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": "TopRestaurants.avg_rating",
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

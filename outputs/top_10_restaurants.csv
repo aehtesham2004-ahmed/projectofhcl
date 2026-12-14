@@ -1,0 +1,11 @@
+restaurant,order_count,avg_delivery_time_min,rating_count,avg_rating,long_delivery_count,rating_rank
+Beatty - Farrell,7,33.27,1,5.0,0,1
+Hyatt - Smith,7,28.98,1,5.0,0,1
+"Skiles, Mosciski and Doyle",10,27.46,1,5.0,0,1
+"Spinka, Weber-Lehner and Brown",6,34.82,1,5.0,0,1
+West-Ziemann Inc,9,28.22,1,5.0,0,1
+"Beier, Prosacco and Bernhard",7,15.49,3,4.67,0,6
+"Baumbach, Pollich and Wilkinson",10,24.03,5,4.6,0,7
+Labadie - Altenwerth,12,23.98,4,4.5,0,8
+"Davis, Howell and Bednar",13,29.71,2,4.5,0,8
+"Littel-Emmerich, Green and Kuvalis",7,28.1,2,4.5,0,8

@@ -1,0 +1,18 @@
+FOOD DELIVERY DATA QUALITY REPORT
+Input: food_delivery_orders.csv
+Data provenance: generated CC0 Food Delivery Sample Database; not company operational data.
+Input rows: 400
+Exact duplicate rows detected: 0
+Repeated order IDs removed after first occurrence: 0
+Rows missing required ID/restaurant removed: 0
+Rows retained after deduplication and required-field checks: 400
+Source-missing ratings retained (not imputed): 300
+Out-of-range ratings converted to null: 0
+Invalid/nonpositive duration rows: 0
+Extreme duration rows (>180 min), excluded from KPI: 0
+Valid duration rows used in KPIs: 400
+Long deliveries (>60 min): 0
+Overall average valid delivery time (min): 26.08
+Overall average rating (valid ratings): 3.64
+Top 10 eligibility: at least 1 valid review rating; rating counts are shown because sample sizes are sparse. Ties use rating count then restaurant name.
+Orders with linked support ticket: 10; ticket subjects are customer-reported issues, not verified delay causes.

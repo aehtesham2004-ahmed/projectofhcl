@@ -1,0 +1,85 @@
+table Orders
+	measure 'Order Count' = DISTINCTCOUNT(Orders[order_id])
+		formatString: #,0
+	measure 'Average Delivery (min)' = AVERAGE(Orders[delivery_time_min])
+		formatString: 0.00
+	measure 'Average Rating' = AVERAGE(Orders[rating])
+		formatString: 0.00
+	measure 'Rated Orders' = CALCULATE(DISTINCTCOUNT(Orders[order_id]), NOT ISBLANK(Orders[rating]))
+		formatString: #,0
+	measure 'Long Deliveries' = CALCULATE(DISTINCTCOUNT(Orders[order_id]), Orders[is_long_delivery] = TRUE())
+		formatString: #,0
+	measure 'Long Delivery Rate' = DIVIDE([Long Deliveries], [Order Count], 0)
+		formatString: 0.0%;-0.0%;0.0%
+	measure 'Missing Ratings' = CALCULATE(DISTINCTCOUNT(Orders[order_id]), ISBLANK(Orders[rating]))
+		formatString: #,0
+	measure 'Invalid Durations' = CALCULATE(DISTINCTCOUNT(Orders[order_id]), Orders[duration_invalid] = TRUE())
+		formatString: #,0
+	measure 'Extreme Durations' = CALCULATE(DISTINCTCOUNT(Orders[order_id]), Orders[duration_extreme] = TRUE())
+		formatString: #,0
+	measure 'Duplicate Order IDs' = COUNTROWS(Orders) - DISTINCTCOUNT(Orders[order_id])
+		formatString: #,0
+	column order_id
+		dataType: string
+		sourceColumn: order_id
+		summarizeBy: none
+	column restaurant
+		dataType: string
+		sourceColumn: restaurant
+		summarizeBy: none
+	column order_date
+		dataType: dateTime
+		formatString: Short Date
+		sourceColumn: order_date
+		summarizeBy: none
+	column delivery_time_min
+		dataType: double
+		formatString: 0.00
+		sourceColumn: delivery_time_min
+		summarizeBy: average
+	column rating
+		dataType: double
+		formatString: 0.00
+		sourceColumn: rating
+		summarizeBy: average
+	column city
+		dataType: string
+		sourceColumn: city
+		summarizeBy: none
+	column cuisine
+		dataType: string
+		sourceColumn: cuisine
+		summarizeBy: none
+	column support_issue
+		dataType: string
+		sourceColumn: support_issue
+		summarizeBy: none
+	column rating_out_of_range
+		dataType: boolean
+		sourceColumn: rating_out_of_range
+		summarizeBy: none
+	column duration_invalid
+		dataType: boolean
+		sourceColumn: duration_invalid
+		summarizeBy: none
+	column duration_valid
+		dataType: boolean
+		sourceColumn: duration_valid
+		summarizeBy: none
+	column duration_extreme
+		dataType: boolean
+		sourceColumn: duration_extreme
+		summarizeBy: none
+	column is_long_delivery
+		dataType: boolean
+		sourceColumn: is_long_delivery
+		summarizeBy: none
+	partition Orders = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\Users\lenovo\OneDrive\Desktop\hcl tech py\project_19_food_delivery_analysis\outputs\clean_orders.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedColumns = Table.TransformColumnTypes(PromotedHeaders, {{"order_id", type text}, {"restaurant", type text}, {"order_date", type date}, {"delivery_time_min", type number}, {"rating", type number}, {"city", type text}, {"cuisine", type text}, {"support_issue", type text}, {"rating_out_of_range", type logical}, {"duration_invalid", type logical}, {"duration_extreme", type logical}, {"duration_valid", type logical}, {"is_long_delivery", type logical}}, "en-US")
+			in
+				TypedColumns

@@ -1,0 +1,40 @@
+table TopRestaurants
+	column restaurant
+		dataType: string
+		sourceColumn: restaurant
+		summarizeBy: none
+	column order_count
+		dataType: int64
+		sourceColumn: order_count
+		summarizeBy: sum
+	column avg_delivery_time_min
+		dataType: double
+		formatString: 0.00
+		sourceColumn: avg_delivery_time_min
+		summarizeBy: average
+	column rating_count
+		dataType: int64
+		sourceColumn: rating_count
+		summarizeBy: sum
+	column avg_rating
+		dataType: double
+		formatString: 0.00
+		sourceColumn: avg_rating
+		summarizeBy: average
+	column long_delivery_count
+		dataType: int64
+		sourceColumn: long_delivery_count
+		summarizeBy: sum
+	column rating_rank
+		dataType: int64
+		sourceColumn: rating_rank
+		summarizeBy: min
+	partition TopRestaurants = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\Users\lenovo\OneDrive\Desktop\hcl tech py\project_19_food_delivery_analysis\outputs\top_10_restaurants.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedColumns = Table.TransformColumnTypes(PromotedHeaders, {{"restaurant", type text}, {"order_count", Int64.Type}, {"avg_delivery_time_min", type number}, {"rating_count", Int64.Type}, {"avg_rating", type number}, {"long_delivery_count", Int64.Type}, {"rating_rank", Int64.Type}}, "en-US")
+			in
+				TypedColumns
